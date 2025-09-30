@@ -1,0 +1,16 @@
+product_id,name,category,sub_category,price
+1,Smartphone,Electronics,Smartphone,1382.24
+2,Laptop,Electronics,Laptop,128.87
+3,Headphones,Electronics,Headphones,890.91
+4,Tablet,Electronics,Tablet,1438.0
+5,Camera,Electronics,Camera,1168.51
+6,Shirt,Clothing,Shirt,59.04
+7,Jeans,Clothing,Jeans,466.43
+8,Jacket,Clothing,Jacket,251.76
+9,Shoes,Clothing,Shoes,831.96
+10,Dress,Clothing,Dress,1285.6
+11,Chair,Home,Chair,1180.82
+12,Table,Home,Table,1221.35
+13,Sofa,Home,Sofa,1269.28
+14,Bed,Home,Bed,1190.73
+15,Lamp,Home,Lamp,460.62
